@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Postcards — Spot the Difference</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%23ff6b4a'/%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23fff7e3' stroke-width='9'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="card">
+  <div id="stamp" aria-hidden="true"><span>POST</span><b>100</b></div>
+  <div id="postmark" aria-hidden="true">TWIN POSTCARDS · EST. TODAY ·</div>
+
+  <header id="hud">
+    <div id="title-block">
+      <h1>Twin Postcards</h1>
+      <p id="level-name">Postcard 1 · Harbour Morning</p>
+    </div>
+    <div id="counter-box">
+      <div id="counter">7 to find</div>
+      <div id="found-count">found 0 / 7</div>
+    </div>
+    <div id="stats">
+      <div class="stat"><label>Score</label><b id="score">0</b></div>
+      <div class="stat"><label>Mistakes</label><b id="mistakes">0</b></div>
+      <div class="stat"><label>Hints</label><b id="hints">3</b></div>
+      <div class="stat"><label>Time</label><b id="clock">3:00</b></div>
+    </div>
+    <nav id="buttons">
+      <button id="btn-hint" type="button">Hint (H)</button>
+      <button id="btn-pause" type="button">Pause</button>
+      <button id="btn-mute" type="button">Sound: on</button>
+      <button id="btn-restart" type="button">Restart (R)</button>
+    </nav>
+  </header>
+
+  <div id="timer-track"><div id="timer-bar"></div></div>
+
+  <section id="panels">
+    <canvas id="board" width="1180" height="500"></canvas>
+    <div id="overlay" hidden>
+      <div id="overlay-card">
+        <h2 id="overlay-title">Twin Postcards</h2>
+        <p id="overlay-text"></p>
+        <div id="level-pick">
+          <button type="button" data-level="0">1 · Harbour Morning · 7</button>
+          <button type="button" data-level="1">2 · Garden Market · 8</button>
+          <button type="button" data-level="2">3 · Mountain Station · 9</button>
+        </div>
+        <button id="overlay-main" type="button">Start</button>
+        <p id="overlay-keys">Click a difference on either postcard · H hint · R restart · 1/2/3 levels · Esc pause · M mute</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="found-strip">
+    <span id="found-label">Found:</span>
+    <span id="found-list"><em>nothing yet — the two postcards look identical… almost</em></span>
+  </footer>
+</main>
+<script src="src/audio.js"></script>
+<script src="src/scenes.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
